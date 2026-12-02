@@ -27,8 +27,8 @@ export function requireRole(user, ...allowedRoles) {
  * owner/admin: everything.
  */
 export const SIDEBAR_VISIBILITY = {
-  [ROLES.OWNER]: ["leads", "dashboard", "blog", "templates", "clients", "services", "landing", "careers", "submissions", "inquiries", "assessments", "diagnosis", "users", "settings"],
-  [ROLES.ADMIN]: ["leads", "dashboard", "blog", "templates", "clients", "services", "landing", "careers", "submissions", "inquiries", "assessments", "diagnosis", "users", "settings"],
+  [ROLES.OWNER]: ["leads", "dashboard", "blog", "templates", "clients", "services", "landing", "careers", "submissions", "inquiries", "assessments", "diagnosis", "service-leads", "users", "settings"],
+  [ROLES.ADMIN]: ["leads", "dashboard", "blog", "templates", "clients", "services", "landing", "careers", "submissions", "inquiries", "assessments", "diagnosis", "service-leads", "users", "settings"],
   [ROLES.WRITER]: ["blog", "templates"],
   [ROLES.HR]: ["careers", "submissions"],
 };
